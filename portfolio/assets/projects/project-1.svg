@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140708"/>
+      <stop offset="55%" stop-color="#220a0d"/>
+      <stop offset="100%" stop-color="#0b0506"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="72%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#e6392f" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#e6392f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg1)"/>
+  <rect width="800" height="520" fill="url(#glow1)"/>
+  <!-- Mock Window -->
+  <rect x="48" y="42" width="704" height="436" rx="14" fill="#12090a" stroke="#4a1a1d" stroke-width="2"/>
+  <rect x="48" y="42" width="704" height="42" rx="14" fill="#1b0c0e"/>
+  <circle cx="76" cy="63" r="6" fill="#ff5f56"/>
+  <circle cx="96" cy="63" r="6" fill="#ffbd2e"/>
+  <circle cx="116" cy="63" r="6" fill="#27c93f"/>
+  <text x="150" y="68" fill="#c99b9b" font-family="monospace" font-size="14">github.com/Anbarasu2410/CodeAssist-AI</text>
+  <!-- Sidebar -->
+  <rect x="64" y="102" width="180" height="356" rx="8" fill="#180b0d" stroke="#331215"/>
+  <text x="82" y="134" fill="#ff6b5b" font-family="sans-serif" font-weight="700" font-size="13">REPOSITORY TREE</text>
+  <rect x="82" y="152" width="140" height="10" rx="4" fill="#4f2225"/>
+  <rect x="94" y="174" width="115" height="8" rx="4" fill="#3b191c"/>
+  <rect x="94" y="194" width="128" height="8" rx="4" fill="#3b191c"/>
+  <rect x="82" y="218" width="144" height="24" rx="5" fill="#4d1417" stroke="#e6392f"/>
+  <text x="92" y="234" fill="#ffd9d4" font-family="monospace" font-size="11">semantic_index.py</text>
+  <rect x="94" y="256" width="120" height="8" rx="4" fill="#3b191c"/>
+  <rect x="94" y="276" width="100" height="8" rx="4" fill="#3b191c"/>
+  <!-- Main Area -->
+  <text x="272" y="140" fill="#ff4d3d" font-family="sans-serif" font-weight="700" font-size="13" letter-spacing="2">FASTAPI · NEXT.JS 14 · MONGODB</text>
+  <text x="272" y="182" fill="#fff3ef" font-family="sans-serif" font-weight="800" font-size="34">AI Repository Assistant</text>
+  <text x="272" y="214" fill="#d4b4b0" font-family="sans-serif" font-size="15">Semantic search &amp; repository-aware code retrieval</text>
+  <!-- Search / Chat Box -->
+  <rect x="272" y="242" width="446" height="54" rx="10" fill="#1c0d0f" stroke="#752429"/>
+  <text x="292" y="274" fill="#f3c5bf" font-family="monospace" font-size="14">&gt; "Trace authentication middleware and JWT flow"</text>
+  <!-- Result cards -->
+  <rect x="272" y="314" width="214" height="122" rx="10" fill="#1a0b0d" stroke="#47191c"/>
+  <text x="290" y="344" fill="#ff7366" font-family="sans-serif" font-weight="700" font-size="14">Semantic Vector Match</text>
+  <rect x="290" y="362" width="165" height="8" rx="4" fill="#52262a"/>
+  <rect x="290" y="380" width="140" height="8" rx="4" fill="#421d20"/>
+  <rect x="290" y="398" width="175" height="8" rx="4" fill="#421d20"/>
+  <rect x="504" y="314" width="214" height="122" rx="10" fill="#1a0b0d" stroke="#47191c"/>
+  <text x="522" y="344" fill="#ff7366" font-family="sans-serif" font-weight="700" font-size="14">FastAPI + Next.js Bridge</text>
+  <rect x="522" y="362" width="160" height="8" rx="4" fill="#52262a"/>
+  <rect x="522" y="380" width="132" height="8" rx="4" fill="#421d20"/>
+  <rect x="522" y="398" width="170" height="8" rx="4" fill="#421d20"/>
+</svg>
+

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anbarasu — Full Stack Developer | Darkroom Portfolio</title>
+  <meta name="description" content="Cinematic 3D Darkroom Portfolio of Anbarasu — Full Stack Developer specializing in Next.js 14, React.js, TypeScript, Node.js, Express.js, PostgreSQL, MongoDB, and AI-powered systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-loading is-page-1">
+  <!-- Developing Loader -->
+  <div id="loader" class="loader" role="status" aria-live="polite">
+    <div class="loader-inner">
+      <div class="loader-safelight" aria-hidden="true"></div>
+      <p class="loader-eyebrow">DARKROOM PORTFOLIO · ANBARASU</p>
+      <h1 class="loader-title">Developing<span id="loader-dots">...</span> <span id="loader-percent">0%</span></h1>
+      <div class="loader-bar-track">
+        <div id="loader-bar-fill" class="loader-bar-fill"></div>
+      </div>
+      <p id="loader-status" class="loader-status">Preparing safelight &amp; negatives...</p>
+    </div>
+  </div>
+
+  <!-- Camera Flash Transition Overlay -->
+  <div id="camera-flash" class="camera-flash" aria-hidden="true"></div>
+
+  <!-- Fixed Top Bar (Never covered by page cards) -->
+  <header class="topbar" id="topbar">
+    <a href="#scene-0" class="brand-badge" id="brand-badge" aria-label="Anbarasu Home">
+      <span class="safelight-dot" aria-hidden="true"></span>
+      <span id="brand-name-text">ANBARASU</span>
+    </a>
+
+    <div class="topbar-actions" id="topbar-actions">
+      <button type="button" id="sound-toggle" class="pill-btn pill-btn-ghost" aria-pressed="false">
+        <span class="sound-icon" aria-hidden="true"></span>
+        <span id="sound-label">Sound off</span>
+      </button>
+      <button type="button" id="lets-talk-btn" class="pill-btn pill-btn-primary">
+        Let's talk
+      </button>
+    </div>
+  </header>
+
+  <!-- Right-side Film Frame Navigation -->
+  <nav class="frame-nav" aria-label="Portfolio scenes">
+    <button type="button" class="frame-dot is-active" data-target="0" title="01 · Safelight"><span>01</span></button>
+    <button type="button" class="frame-dot" data-target="1" title="02 · Developing"><span>02</span></button>
+    <button type="button" class="frame-dot" data-target="2" title="03 · Projects"><span>03</span></button>
+    <button type="button" class="frame-dot" data-target="3" title="04 · About"><span>04</span></button>
+    <button type="button" class="frame-dot" data-target="4" title="05 · Skills"><span>05</span></button>
+    <button type="button" class="frame-dot" data-target="5" title="06 · Contact"><span>06</span></button>
+  </nav>
+
+  <!-- Fixed Full-Viewport Stage (Videos + Interactive Darkroom Canvas + Active Scene UI) -->
+  <div class="stage" id="stage">
+    <!-- Video Layer (used automatically if 01-light.mp4 .. 06-contact.mp4 exist) -->
+    <div class="video-layer" id="video-layer" aria-hidden="true"></div>
+
+    <!-- Interactive 3D Darkroom Canvas Layer (scrubbed frame-by-frame with scroll) -->
+    <canvas id="darkroom-canvas" class="darkroom-canvas" aria-hidden="true"></canvas>
+
+    <!-- Film Grain & Darkroom Safelight Vignette -->
+    <div class="film-grain" aria-hidden="true"></div>
+    <div class="safelight-vignette" aria-hidden="true"></div>
+
+    <!-- Scene Overlays (Safe area below topbar) -->
+    <div class="scene-overlays">
+
+      <!-- PAGE 1: LIGHT ON / HERO -->
+      <div class="scene-ui scene-ui-0 is-active" data-scene-ui="0">
+        <div class="hero-content">
+          <p class="hero-badge reveal-line" id="hero-badge">THE DARKROOM — A 3D PORTFOLIO</p>
+          <h1 class="hero-name reveal-line" id="hero-name">ANBARASU</h1>
+          <h2 class="hero-role reveal-line" id="hero-role">FULL STACK DEVELOPER</h2>
+          <p class="hero-tagline reveal-line" id="hero-tagline"></p>
+          <p class="hero-sub reveal-line" id="hero-sub"></p>
+          <div class="scroll-cue reveal-line">
+            <span class="scroll-mouse"><span></span></span>
+            <span>Scroll to develop</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PAGE 2: DEVELOPING / FEATURED PROJECT -->
+      <div class="scene-ui scene-ui-1" data-scene-ui="1">
+        <div class="developing-layout">
+          <div class="developing-quote-box">
+            <p class="quote-eyebrow">02 · IN THE DEVELOPER TRAY</p>
+            <blockquote id="developing-quote" class="developing-quote"></blockquote>
+          </div>
+
+          <article class="featured-card" id="featured-card">
+            <div class="featured-thumb-wrap">
+              <img id="featured-img" src="" alt="" />
+              <span class="featured-pill">DEVELOPING AN IDEA · FEATURED</span>
+            </div>
+            <div class="featured-body">
+              <h2 id="featured-title"></h2>
+              <p id="featured-summary"></p>
+              <div id="featured-stack" class="tag-row"></div>
+              <div class="featured-actions">
+                <button type="button" id="featured-open-btn" class="action-btn">View project &rarr;</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- PAGE 3: 3 CLIPPED PROJECT PRINTS -->
+      <div class="scene-ui scene-ui-2" data-scene-ui="2">
+        <div class="projects-stage">
+          <div class="projects-headers" id="projects-headers"></div>
+          <div class="twine-wire" aria-hidden="true"></div>
+          <div class="prints-grid" id="prints-grid"></div>
+          <p class="prints-hint">Click any hanging print to inspect the full build &amp; live link</p>
+        </div>
+      </div>
+
+      <!-- PAGE 4: ABOUT / THE STORY SO FAR -->
+      <div class="scene-ui scene-ui-3" data-scene-ui="3">
+        <div class="about-layout">
+          <div class="pinned-note-stage">
+            <div class="pinned-note-card" id="pinned-note-card">
+              <span class="pin-head" aria-hidden="true"></span>
+              <span class="note-index" id="pinned-note-index">NOTE 01 / 03</span>
+              <p id="pinned-note-text"></p>
+            </div>
+          </div>
+
+          <aside class="about-card" id="about-card">
+            <p class="about-eyebrow" id="about-eyebrow">ABOUT ME</p>
+            <h2 class="about-heading" id="about-heading">THE STORY SO FAR</h2>
+            <p class="about-summary" id="about-summary"></p>
+
+            <div class="about-tabs" role="tablist" aria-label="About details">
+              <button type="button" class="about-tab is-active" data-tab="overview">Focus &amp; Stats</button>
+              <button type="button" class="about-tab" data-tab="experience">Experience</button>
+              <button type="button" class="about-tab" data-tab="education">Edu &amp; Certs</button>
+            </div>
+
+            <div class="about-panel is-active" data-panel="overview">
+              <div class="interest-pills" id="about-interests"></div>
+              <div class="stats-grid" id="about-stats"></div>
+            </div>
+
+            <div class="about-panel" data-panel="experience" id="about-experience"></div>
+            <div class="about-panel" data-panel="education" id="about-education"></div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- PAGE 5: SKILLS LIGHT TABLE -->
+      <div class="scene-ui scene-ui-4" data-scene-ui="4">
+        <div class="skills-layout">
+          <div class="film-strips-visual" aria-hidden="true" id="film-strips-visual"></div>
+          <div class="skills-card">
+            <p class="skills-eyebrow">MY SKILLS · LIGHT TABLE</p>
+            <h2 class="skills-title" id="skills-title">TOOLS I DEVELOP IDEAS WITH</h2>
+            <div class="skills-viewport">
+              <div class="skills-list" id="skills-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PAGE 6: PAPER CONTACT FORM -->
+      <div class="scene-ui scene-ui-5" data-scene-ui="5">
+        <div class="contact-layout">
+          <div class="contact-print-preview">
+            <div class="held-sign">
+              <span>LET'S BUILD</span>
+              <strong>THE NEXT ONE</strong>
+              <em>CONTACT</em>
+            </div>
+          </div>
+
+          <div class="paper-form-card">
+            <div class="paper-clip" aria-hidden="true"></div>
+            <p class="paper-eyebrow" id="contact-eyebrow">LET'S CAPTURE THE NEXT ONE</p>
+            <h2 class="paper-heading" id="contact-heading">CONTACT</h2>
+
+            <form id="contact-form" class="contact-form">
+              <label for="contact-name">NAME</label>
+              <input id="contact-name" name="name" type="text" placeholder="Your name" required />
+
+              <label for="contact-email">EMAIL</label>
+              <input id="contact-email" name="email" type="email" placeholder="you@company.com" required />
+
+              <label for="contact-message">MESSAGE</label>
+              <textarea id="contact-message" name="message" rows="3" placeholder="Tell me about your role, project, or idea..." required></textarea>
+
+              <button type="submit" class="paper-submit-btn">Send message &rarr;</button>
+            </form>
+
+            <div class="contact-links" id="contact-links"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scroll Track: 6 Pages that drive frame-by-frame scrubbing -->
+  <main class="scroll-track" id="scroll-track">
+    <section id="scene-0" class="scene-section" data-scene="0" aria-label="Safelight Intro"></section>
+    <section id="scene-1" class="scene-section" data-scene="1" aria-label="Developing Idea"></section>
+    <section id="scene-2" class="scene-section" data-scene="2" aria-label="Projects"></section>
+    <section id="scene-3" class="scene-section" data-scene="3" aria-label="About Me"></section>
+    <section id="scene-4" class="scene-section" data-scene="4" aria-label="Skills"></section>
+    <section id="scene-5" class="scene-section" data-scene="5" aria-label="Contact"></section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">&times;</button>
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-content">
+        <p class="modal-num" id="modal-num"></p>
+        <h2 id="modal-title"></h2>
+        <p class="modal-subtitle" id="modal-subtitle"></p>
+        <p class="modal-summary" id="modal-summary"></p>
+        <ul class="modal-highlights" id="modal-highlights"></ul>
+        <div class="tag-row" id="modal-stack"></div>
+        <div class="modal-footer">
+          <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" class="action-btn">Open Project &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
+

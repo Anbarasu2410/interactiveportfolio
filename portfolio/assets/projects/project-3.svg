@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0607"/>
+      <stop offset="60%" stop-color="#1e080a"/>
+      <stop offset="100%" stop-color="#080405"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="55%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#e6392f" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#e6392f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg3)"/>
+  <rect width="800" height="520" fill="url(#glow3)"/>
+  <rect x="48" y="42" width="704" height="436" rx="14" fill="#12090a" stroke="#4a1a1d" stroke-width="2"/>
+  <rect x="48" y="42" width="704" height="42" rx="14" fill="#1b0c0e"/>
+  <circle cx="76" cy="63" r="6" fill="#ff5f56"/>
+  <circle cx="96" cy="63" r="6" fill="#ffbd2e"/>
+  <circle cx="116" cy="63" r="6" fill="#27c93f"/>
+  <text x="150" y="68" fill="#c99b9b" font-family="monospace" font-size="14">VS Code Marketplace · Anbarasu24.breakpoint</text>
+  <!-- Title -->
+  <text x="80" y="132" fill="#ff4d3d" font-family="sans-serif" font-weight="700" font-size="13" letter-spacing="2">TYPESCRIPT · VS CODE APIS · FILE HASHING</text>
+  <text x="80" y="172" fill="#fff3ef" font-family="sans-serif" font-weight="800" font-size="34">BreakPoint Extension</text>
+  <text x="80" y="202" fill="#d4b4b0" font-family="sans-serif" font-size="15">File-hash checkpoints with Diff View, Activity Bar &amp; Status Bar</text>
+  <!-- Activity Bar + Diff View mockup -->
+  <rect x="80" y="232" width="54" height="206" rx="8" fill="#1f0d10" stroke="#4d1a1e"/>
+  <circle cx="107" cy="264" r="10" fill="#e6392f"/>
+  <rect x="97" y="294" width="20" height="20" rx="4" fill="#4f2225"/>
+  <rect x="97" y="330" width="20" height="20" rx="4" fill="#4f2225"/>
+  <rect x="148" y="232" width="276" height="206" rx="8" fill="#190a0c" stroke="#4a1a1d"/>
+  <text x="166" y="262" fill="#ff7366" font-family="monospace" font-size="13">CHECKPOINT DIFF VIEW</text>
+  <rect x="166" y="280" width="240" height="26" rx="4" fill="#3a1216"/>
+  <text x="176" y="298" fill="#ff8f85" font-family="monospace" font-size="12">- const hash = oldDigest;</text>
+  <rect x="166" y="314" width="240" height="26" rx="4" fill="#172c1d"/>
+  <text x="176" y="332" fill="#8be8a4" font-family="monospace" font-size="12">+ const hash = sha256(src);</text>
+  <rect x="166" y="356" width="240" height="62" rx="6" fill="#230e10"/>
+  <text x="178" y="382" fill="#d4b4b0" font-family="monospace" font-size="12">Modified: 3 files tracked</text>
+  <text x="178" y="402" fill="#ff6b5b" font-family="monospace" font-size="12">Status Bar: Checkpoint Ready</text>
+  <!-- Feature badges -->
+  <rect x="442" y="232" width="276" height="60" rx="8" fill="#1b0b0d" stroke="#521c20"/>
+  <text x="462" y="267" fill="#fff3ef" font-family="sans-serif" font-weight="700" font-size="15">01 · File-Hash Checkpoints</text>
+  <rect x="442" y="305" width="276" height="60" rx="8" fill="#1b0b0d" stroke="#521c20"/>
+  <text x="462" y="340" fill="#fff3ef" font-family="sans-serif" font-weight="700" font-size="15">02 · Built-in Diff View</text>
+  <rect x="442" y="378" width="276" height="60" rx="8" fill="#1b0b0d" stroke="#521c20"/>
+  <text x="462" y="413" fill="#fff3ef" font-family="sans-serif" font-weight="700" font-size="15">03 · Activity &amp; Status Bar</text>
+</svg>
+
